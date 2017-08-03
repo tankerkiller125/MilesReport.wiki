@@ -1,5 +1,5 @@
 Welcome to the MilesReport wiki!
 
-[Requirments](requirements)
+[Requirments](Requirements)
 
-[Installation](installation)
+[Installation](Installation)
